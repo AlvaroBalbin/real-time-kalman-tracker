@@ -11,14 +11,21 @@ The code runs live from a webcam and visualizes:
 
 ## Demonstrations
 
-| Test | Description | Preview |
-|------|-------------|---------|
-| iPhone Detection | Tracking is smooth. The iPhone has a mostly uniform color, so the HSV mask is clean and the tracker locks on easily. | ![iPhone Detection](images/kalmanDetectionIPhone.png) |
-| Leaf Detection | Tracking is harder. The leaf has lots of different greens and lighting changes, so the mask flickers and sometimes latches onto the background. | ![Leaf Detection](images/kalmanDetectionLeaf.png) |
+### iPhone Tracking
+Tracking is smooth because the iPhone has a consistent color, so the HSV mask isolates it cleanly.
 
-Videos are in the `videos/` folder:
-- `iPhone Demonstration.mp4`
-- `Leaf Demonstration.mp4`
+![iPhone Detection](images/kalmanDetectionIPhone.png)
+
+<video src="videos/iPhone%20Demonstration.mp4" width="480" controls></video>
+
+
+### Leaf Tracking
+Tracking is more difficult because the leaf contains multiple shades of green and varying lighting.  
+The HSV mask flickers and sometimes includes background areas, which makes the Kalman filter work harder to stay stable.
+
+![Leaf Detection](images/kalmanDetectionLeaf.png)
+
+<video src="videos/Leaf%20Demonstration.mp4" width="480" controls></video>
 
 Screenshots are in `images/`.
 
