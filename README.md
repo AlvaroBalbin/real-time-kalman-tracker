@@ -16,7 +16,8 @@ Tracking is smooth because the iPhone has a consistent color, so the HSV mask is
 
 ![iPhone Detection](images/kalmanDetectionIPhone.png)
 
-<video src="videos/iPhone%20Demonstration.mp4" width="480" controls></video>
+
+[Watch iPhone Demo](videos/iPhone%20Demonstration.mp4)
 
 
 ### Leaf Tracking
@@ -25,7 +26,8 @@ The HSV mask flickers and sometimes includes background areas, which makes the K
 
 ![Leaf Detection](images/kalmanDetectionLeaf.png)
 
-<video src="videos/Leaf%20Demonstration.mp4" width="480" controls></video>
+
+[Watch Leaf Demo](videos/Leaf%20Demonstration.mp4)
 
 Screenshots are in `images/`.
 
