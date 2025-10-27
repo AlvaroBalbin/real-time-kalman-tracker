@@ -1,5 +1,8 @@
 # Kalman Tracker (Color-Based Object Tracking)
 
+Author: **Alvaro Balbin** 
+University of Bath
+
 This project is a real-time Kalman filter tracker for a colored object.  
 It uses HSV color segmentation to detect the object in each frame, then uses a Kalman filter to predict and smooth its motion.
 
@@ -9,27 +12,26 @@ The code runs live from a webcam and visualizes:
 - and the Kalman estimate (blue).
 
 
-## Demonstrations
-
 ### iPhone Tracking
+
+[![iPhone Demo – YouTube](https://img.youtube.com/vi/GJF4zqmgFdA/0.jpg)](https://youtu.be/GJF4zqmgFdA)
+
 Tracking is smooth because the iPhone has a consistent color, so the HSV mask isolates it cleanly.
 
+**Detection Result:**
 ![iPhone Detection](images/kalmanDetectionIPhone.png)
 
-
-[Watch iPhone Demo](videos/iPhone%20Demonstration.mp4)
-
+---
 
 ### Leaf Tracking
+
+[![Leaf Demo – YouTube](https://img.youtube.com/vi/X6idD4gVjTI/0.jpg)](https://youtu.be/X6idD4gVjTI)
+
 Tracking is more difficult because the leaf contains multiple shades of green and varying lighting.  
 The HSV mask flickers and sometimes includes background areas, which makes the Kalman filter work harder to stay stable.
 
+**Detection Result:**
 ![Leaf Detection](images/kalmanDetectionLeaf.png)
-
-
-[Watch Leaf Demo](videos/Leaf%20Demonstration.mp4)
-
-Screenshots are in `images/`.
 
 
 ## How It Works
@@ -90,5 +92,15 @@ These are the next steps I would try:
   - If no detection this frame, keep predicting with the Kalman filter instead of snapping to nothing.
 
 
-Author: **Alvaro Balbin** 
-University of Bath
+## References
+
+Key MATLAB documentation and resources used during development:
+
+- [MATLAB: Object Detection (Computer Vision Toolbox)](https://uk.mathworks.com/help/vision/object-detection.html)  
+- [MATLAB: Understanding Color Spaces](https://uk.mathworks.com/help/images/understanding-color-spaces-and-color-space-conversion.html)  
+- [MATLAB: insertShape](https://uk.mathworks.com/help/vision/ref/insertshape.html)  
+- [Kalman Filter (Wikipedia)](https://en.wikipedia.org/wiki/Kalman_filter)  
+- [Kalman Gain Explanation](https://kalmanfilter.net/kalmanGain.html)  
+- [Root Mean Square Error (C3.ai)](https://c3.ai/glossary/data-science/root-mean-square-error-rmse/)  
+- [Shades of Green (Wikipedia)](https://en.wikipedia.org/wiki/Shades_of_green)
+
